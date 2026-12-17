@@ -1,0 +1,11 @@
+{
+  "columns": [
+    {"name": "id", "type": "int", "required": true, "nullable": false, "unique": true},
+    {"name": "name", "type": "string", "required": true, "nullable": false, "min_length": 2},
+    {"name": "email", "type": "email", "required": true, "nullable": false},
+    {"name": "age", "type": "int", "min": 0, "max": 130},
+    {"name": "status", "type": "string", "allowed": ["active", "inactive", "pending"]}
+  ],
+  "allow_extra_columns": false,
+  "min_rows": 1
+}

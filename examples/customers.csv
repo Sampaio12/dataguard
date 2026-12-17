@@ -1,0 +1,5 @@
+id,name,email,age,status
+1,Ana Silva,ana@example.com,34,active
+2,Bruno Costa,bruno@example.com,28,active
+3,Carla Dias,carla@example.com,41,pending
+4,Diego Reis,diego@example.com,19,inactive
