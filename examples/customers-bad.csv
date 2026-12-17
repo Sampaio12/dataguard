@@ -1,0 +1,4 @@
+id,name,email,age,status
+1,Ana Silva,ana@example.com,34,active
+1,,not-an-email,250,unknown
+3,Carla Dias,carla@example.com,41,pending
