@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dataguard"
+version = "1.0.0"
+description = "Data quality validator for CSV and JSON datasets: schema checks, duplicate detection, statistics and HTML/JSON reports."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Marcelo Sampaio" }]
+requires-python = ">=3.10"
+keywords = ["data-quality", "validation", "csv", "json", "cli", "etl"]
+
+[project.scripts]
+dataguard = "dataguard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dataguard*"]
